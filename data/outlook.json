@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:13+00:00",
+  "generated_at": "2026-12-09T00:17+00:00",
   "model": "claude-sonnet-5-5",
   "outlooks": [
     {
@@ -7,76 +7,76 @@
       "outlook": "Neutral",
       "confidence": "low",
       "drivers": [
-        "Ras Tanura refinery attack and Gulf shipping threats",
-        "Mexico Salina Cruz refinery shutdown after quake",
-        "Price down 16% in 3 months; headlines mostly crude/diesel, not coke"
+        "Refinery disruptions: Ras Tanura attack, Mexico Salina Cruz shutdown",
+        "Russian refining hit by strikes",
+        "Price down 16% in 3 months"
       ],
-      "summary": "Refinery disruptions in Saudi Arabia, Mexico and Russia are mildly bullish, but the supply-pressure score is weak (+0.13) and none of the headlines directly cover coke output. Price has fallen 16% in three months, so the market is not signalling a shortage.",
-      "watch_next": "Watch whether the Salina Cruz and Ras Tanura outages last long enough to cut coke output and exports.",
+      "summary": "Refinery outages in Saudi Arabia, Mexico and Russia add some supply risk, but most are short-lived or only indirectly linked to petcoke output. The price has fallen 16% in three months and the supply-pressure score is weak (+0.13).",
+      "watch_next": "Watch for any lasting damage at Ras Tanura or other Gulf refineries, and the restart timing of Salina Cruz.",
+      "summary_zh": "沙特、墨西哥和俄罗斯的炼厂中断带来一定供应风险,但多数影响短暂,或与石油焦产量只有间接关联。价格三个月下跌16%,供应压力评分偏弱(+0.13)。",
       "drivers_zh": [
-        "Ras Tanura炼油厂遭袭击及海湾航运受威胁",
-        "墨西哥Salina Cruz炼油厂地震后停产",
-        "价格三个月下跌16%;新闻多涉及原油/柴油,而非石油焦"
+        "炼厂受扰:拉斯坦努拉遇袭、墨西哥萨利纳克鲁斯停产",
+        "俄罗斯炼油受袭击影响",
+        "价格三个月下跌16%"
       ],
-      "summary_zh": "沙特、墨西哥和俄罗斯的炼厂中断略偏利多,但供应压力得分偏弱(+0.13),且没有新闻直接涉及石油焦产量。价格三个月下跌16%,市场并未显示出短缺。",
-      "watch_next_zh": "关注Salina Cruz和Ras Tanura的停产是否持续足够长,以致影响石油焦产量和出口。"
+      "watch_next_zh": "关注拉斯坦努拉或其他海湾炼厂是否出现长期损毁,以及萨利纳克鲁斯的复产时间。"
     },
     {
       "commodity": "Gold",
-      "outlook": "Neutral",
+      "outlook": "Downside risk",
       "confidence": "medium",
       "drivers": [
-        "Fed rate-hike bets and strong dollar weigh on price",
-        "Central bank buying for seventh straight month",
-        "No supply-side headlines"
+        "Fed rate-hike bets and strong US dollar",
+        "Gold down over 35% from January high",
+        "Central bank buying offers some support"
       ],
-      "summary": "The news is about macro and demand, not supply. There are no supply headlines, and price has dropped 15% in three months. Central bank buying is supportive but this is not a supply shortage.",
-      "watch_next": "Watch the Fed decision and US inflation data.",
+      "summary": "Gold is not a supply-shortage story; there are no supply headlines. Prices are driven by rate and dollar concerns, with central bank buying providing only partial support.",
+      "watch_next": "Watch the upcoming Fed decision and US inflation data.",
+      "summary_zh": "黄金并非供应短缺题材,没有相关供应新闻。价格主要受利率和美元影响,央行购金仅提供部分支撑。",
       "drivers_zh": [
-        "美联储加息预期和美元走强压制金价",
-        "央行连续第七个月购金",
-        "没有供应端新闻"
+        "美联储加息预期与美元走强",
+        "金价较1月高点下跌逾35%",
+        "央行购金提供一定支撑"
       ],
-      "summary_zh": "新闻主要涉及宏观和需求,而非供应。没有供应类新闻,价格三个月下跌15%。央行购金提供支撑,但这不属于供应短缺。",
-      "watch_next_zh": "关注美联储利率决议和美国通胀数据。"
+      "watch_next_zh": "关注即将公布的美联储决议和美国通胀数据。"
     },
     {
       "commodity": "Cobalt",
       "outlook": "Upside risk",
       "confidence": "high",
       "drivers": [
-        "DR Congo halted all cobalt exports from Nov 30, no end date",
-        "Futures jumped 33% on the news",
-        "Ban aims to lift prices after a 24% drop"
+        "Congo reimposes full cobalt export ban",
+        "No end date set for the ban",
+        "Futures jumped 33% on the announcement"
       ],
-      "summary": "The world's biggest producer has suspended all exports with no end date, a major supply cut. Prices fell 24% over three months before the ban, so part of the jump is a rebound, but an open-ended ban points to more upside.",
-      "watch_next": "Watch for any ARECOMS announcement on lifting or setting quotas for the export ban.",
+      "summary": "The world's top producer has halted all cobalt exports with no end date, a major supply shock. The price data is from September and is out of date, so part of the jump may already be priced in, but the ban is still ongoing.",
+      "watch_next": "Watch for any end date, export quotas or easing from Congo's regulator ARECOMS.",
+      "summary_zh": "全球最大生产国刚果(金)全面暂停钴出口且未设结束日期,属重大供应冲击。价格数据截至9月,已显滞后,部分涨幅可能已被计入,但禁令仍在持续。",
       "drivers_zh": [
-        "刚果(金)自11月30日起暂停所有钴出口,无结束日期",
-        "消息公布后期货上涨33%",
-        "禁令旨在价格下跌24%后提振价格"
+        "刚果(金)再度全面禁止钴出口",
+        "禁令没有结束日期",
+        "消息公布后期货上涨33%"
       ],
-      "summary_zh": "全球最大生产国暂停所有出口且无结束日期,属于重大供应削减。禁令前价格三个月下跌24%,部分涨幅是反弹,但无限期禁令意味着仍有上行空间。",
-      "watch_next_zh": "关注ARECOMS是否宣布解除禁令或设定出口配额。"
+      "watch_next_zh": "关注刚果(金)监管机构ARECOMS是否公布结束日期、出口配额或放宽措施。"
     },
     {
       "commodity": "Molybdenum",
       "outlook": "Upside risk",
       "confidence": "medium",
       "drivers": [
-        "SMM reports molybdenum shortage in Europe, Asia following",
-        "Zinc smelter halts and tight by-product supply",
-        "China export-control pause only to Jan 27"
+        "Molybdenum shortage reported in Europe and Asia",
+        "Price up 18% in 3 months, 42% in 12 months",
+        "Smelter cuts and export policy risks"
       ],
-      "summary": "Market reports point to a tightening molybdenum supply, and the supply score is high (+0.60). Price is already up 18% in three months and 42% over a year, so some of it is priced in, but further upside is possible.",
-      "watch_next": "Watch the Jan 27 expiry of China's metals-ban pause and further regional shortage reports.",
+      "summary": "Trade reports point to tightening supply and possible higher January prices. Prices have already risen sharply, but the shortage reports suggest more upside.",
+      "watch_next": "Watch January contract prices and China's metals-ban pause expiry on January 27.",
+      "summary_zh": "行业报道显示供应趋紧,1月价格可能走高。价格已大幅上涨,但短缺报道显示仍有上行空间。",
       "drivers_zh": [
-        "SMM报道欧洲钼短缺,亚洲随后跟进",
-        "锌冶炼厂停产,副产品供应偏紧",
-        "中国出口管制暂缓期仅至1月27日"
+        "欧洲和亚洲出现钼短缺",
+        "价格三个月上涨18%,十二个月上涨42%",
+        "冶炼厂减产与出口政策风险"
       ],
-      "summary_zh": "市场报道显示钼供应趋紧,供应压力得分较高(+0.60)。价格三个月已涨18%、一年涨42%,部分已被计入,但仍可能进一步上涨。",
-      "watch_next_zh": "关注1月27日中国金属禁令暂缓期到期及更多地区短缺报道。"
+      "watch_next_zh": "关注1月合约价格以及中国对美金属禁令暂停期于1月27日到期。"
     },
     {
       "commodity": "Lithium",
@@ -84,132 +84,132 @@
       "confidence": "low",
       "drivers": [
         "Zimbabwe lithium export ban risk",
-        "Generic metals headlines on smelters and China export pause",
+        "Most headlines are about other metals",
         "Price down 13% in 3 months"
       ],
-      "summary": "Few headlines are specific to lithium. The Zimbabwe export ban is a possible risk, but most other items concern other metals. Price is up 71% over a year but has eased lately.",
-      "watch_next": "Watch the implementation details of Zimbabwe's lithium export ban.",
+      "summary": "Few headlines are specific to lithium. Zimbabwe's export ban is a risk, but the price has fallen 13% in three months and the supply score is low (+0.20).",
+      "watch_next": "Watch for Zimbabwe's export ban implementation and any Chinese supply cuts.",
+      "summary_zh": "与锂直接相关的新闻很少。津巴布韦出口禁令是风险点,但价格三个月下跌13%,供应评分较低(+0.20)。",
       "drivers_zh": [
         "津巴布韦锂出口禁令风险",
-        "关于冶炼厂和中国出口暂缓的通用金属新闻",
+        "多数新闻与其他金属相关",
         "价格三个月下跌13%"
       ],
-      "summary_zh": "与锂直接相关的新闻很少。津巴布韦出口禁令是潜在风险,但其他多数新闻涉及其他金属。价格一年上涨71%,但近期回落。",
-      "watch_next_zh": "关注津巴布韦锂出口禁令的具体实施细节。"
+      "watch_next_zh": "关注津巴布韦出口禁令的实施情况以及中国是否减产。"
     },
     {
       "commodity": "Rare Earths",
       "outlook": "Upside risk",
       "confidence": "medium",
       "drivers": [
-        "China expanded rare earth export controls",
-        "Thailand banning chemical exports to Myanmar rare earth mines",
-        "China's US metals-ban pause ends Jan 27"
+        "China expands rare earth export controls",
+        "Thailand bans chemical exports to Myanmar rare earth mines",
+        "Price up 36% in 12 months"
       ],
-      "summary": "The Thai chemical ban can cut Myanmar mine output, and China's tighter export controls add risk. Price is up 36% over a year but only 4% in three months, so there is room to rise.",
-      "watch_next": "Watch Myanmar mine output after the Thai ban and the Jan 27 China pause expiry.",
+      "summary": "Wider Chinese export controls and Thailand's chemical ban could reduce Myanmar rare earth output. Prices are already up 36% over the year, but the 3-month rise is modest, so more upside is possible.",
+      "watch_next": "Watch Myanmar mine output after Thailand's ban and China's January 27 pause expiry.",
+      "summary_zh": "中国扩大出口管制,泰国禁止化学品出口,可能削减缅甸稀土产出。价格年内已涨36%,但近三个月涨幅温和,仍有上行空间。",
       "drivers_zh": [
         "中国扩大稀土出口管制",
         "泰国禁止向缅甸稀土矿出口化学品",
-        "中国对美金属禁令暂缓期1月27日到期"
+        "价格十二个月上涨36%"
       ],
-      "summary_zh": "泰国的化学品禁令可能削减缅甸矿山产量,中国收紧出口管制也增加风险。价格一年上涨36%,但三个月仅涨4%,仍有上行空间。",
-      "watch_next_zh": "关注泰国禁令后缅甸矿山的产量,以及1月27日中国暂缓期到期。"
+      "watch_next_zh": "关注泰国禁令后缅甸矿山产出,以及中国1月27日暂停期到期。"
     },
     {
       "commodity": "Tin",
       "outlook": "Neutral",
       "confidence": "low",
       "drivers": [
-        "Thailand chemical ban tied to Myanmar mine pollution",
-        "Generic smelter and China export headlines",
+        "Thai chemical ban and Myanmar pollution concerns",
+        "Generic smelter and export headlines",
         "Price up 56% in 12 months"
       ],
-      "summary": "Headlines are mostly general metals news and not specific to tin. The Myanmar pollution issue is a minor risk. Price is already up 56% over a year, with flat recent change.",
-      "watch_next": "Watch for Myanmar mining disruptions linked to the Thai export ban.",
+      "summary": "Headlines are mostly general metals news with little tin-specific content. The price is already up 56% over the year, and the supply score is low (+0.13).",
+      "watch_next": "Watch for Myanmar mine output news and China's January 27 pause expiry.",
+      "summary_zh": "新闻多为泛金属消息,锡的针对性内容很少。价格年内已涨56%,供应评分较低(+0.13)。",
       "drivers_zh": [
-        "泰国化学品禁令与缅甸矿区污染相关",
-        "通用冶炼厂和中国出口新闻",
-        "价格12个月上涨56%"
+        "泰国化学品禁令与缅甸污染问题",
+        "一般性冶炼厂和出口新闻",
+        "价格十二个月上涨56%"
       ],
-      "summary_zh": "新闻多为通用金属消息,并非针对锡。缅甸污染问题是小幅风险。价格一年已涨56%,近期持平。",
-      "watch_next_zh": "关注与泰国出口禁令相关的缅甸矿山中断情况。"
+      "watch_next_zh": "关注缅甸矿山产出消息以及中国1月27日暂停期到期。"
     },
     {
       "commodity": "Antimony",
       "outlook": "Neutral",
       "confidence": "low",
       "drivers": [
-        "A major Chinese antimony mine halted production",
-        "China's US export ban pause nears expiry",
-        "Price down 56% over 12 months"
+        "Major Chinese antimony mine halted production",
+        "China's export ban pause to January 27",
+        "Price down 56% in 12 months"
       ],
-      "summary": "A mine halt and the pending export-ban expiry are bullish, but the supply score is low (+0.06) and price is down 56% over a year, which points to ample supply. Evidence is mixed.",
-      "watch_next": "Watch for the Jan 27 expiry of China's export-ban pause and the mine's restart.",
+      "summary": "A mine halt and export-ban risks are bullish, but the price is down 56% over the year and the supply score is near zero (+0.06). Overall signals are mixed.",
+      "watch_next": "Watch the January 27 expiry of China's export-ban pause and the mine restart.",
+      "summary_zh": "矿山停产和出口禁令风险偏多,但价格年内下跌56%,供应评分接近零(+0.06),整体信号不一。",
       "drivers_zh": [
-        "中国一座大型锑矿停产",
-        "中国对美出口禁令暂缓期临近到期",
-        "价格12个月下跌56%"
+        "中国一大型锑矿停产",
+        "中国出口禁令暂停期至1月27日",
+        "价格十二个月下跌56%"
       ],
-      "summary_zh": "矿山停产和出口禁令暂缓期将到期偏利多,但供应压力得分较低(+0.06),且价格一年下跌56%,显示供应充裕。证据好坏参半。",
-      "watch_next_zh": "关注1月27日中国出口禁令暂缓期到期以及该矿山复产情况。"
+      "watch_next_zh": "关注1月27日中国出口禁令暂停期到期以及该矿复产情况。"
     },
     {
       "commodity": "Gallium/Germanium (HS 811292)",
-      "outlook": "Upside risk",
+      "outlook": "Neutral",
       "confidence": "medium",
       "drivers": [
-        "China ceased gallium exports to the US",
-        "Export controls remain a 2027 risk",
-        "Price already up 67% in 3 months"
+        "China approves first US gallium shipment since 2023",
+        "Export suspension extended to January 27",
+        "Price up 67% in 3 months"
       ],
-      "summary": "China's halt of gallium exports to the US and ongoing controls support further tightness. But price is up 67% in three months, so much of the shortage is already priced in, and a pause extension limits the near-term extra upside.",
-      "watch_next": "Watch the Jan 27 expiry of China's pause and any new export license rules.",
+      "summary": "Prices have already jumped sharply, and recent news points to some easing of Chinese exports to the US. Control risks remain, so the shortage looks largely priced in.",
+      "watch_next": "Watch whether more US gallium shipments are approved before January 27.",
+      "summary_zh": "价格已大幅上涨,近期消息显示中国对美出口有所放松。管制风险仍在,但短缺大体已被计入价格。",
       "drivers_zh": [
-        "中国停止向美国出口镓",
-        "出口管制仍是2027年的风险",
-        "价格三个月已上涨67%"
+        "中国批准2023年以来首批对美镓出货",
+        "出口暂停期延长至1月27日",
+        "价格三个月上涨67%"
       ],
-      "summary_zh": "中国停止对美镓出口且管制持续,支持供应继续偏紧。但价格三个月已涨67%,大部分短缺已被计入,暂缓期延长也限制了近期额外上行空间。",
-      "watch_next_zh": "关注1月27日中国暂缓期到期及任何新的出口许可规定。"
+      "watch_next_zh": "关注1月27日前是否有更多对美镓出货获批。"
     },
     {
       "commodity": "Calcined Pet Coke (CPC)",
       "outlook": "Neutral",
       "confidence": "low",
       "drivers": [
-        "Ras Tanura refinery attack and Gulf risks",
-        "Mexico and Russia refinery outages",
-        "Cement demand for petcoke lifting 2027 demand"
+        "Refinery disruptions in Saudi Arabia, Mexico and Russia",
+        "Petcoke and freight costs lifting cement demand",
+        "Price up 15% in 3 months"
       ],
-      "summary": "Refinery outages are mildly supportive, and cement demand adds some pull. But the supply score is weak (+0.13) and no headline directly covers calcined coke supply. Price is already up 15%.",
-      "watch_next": "Watch how long the Ras Tanura and Salina Cruz outages last and any effect on coke exports.",
+      "summary": "Refinery outages and firm demand add mild upside, but the effects on calcined coke supply are indirect and the score is weak (+0.13). Prices have already risen 15%.",
+      "watch_next": "Watch for lasting Gulf refinery damage and the restart of Salina Cruz.",
+      "summary_zh": "炼厂中断和需求坚挺带来温和上行压力,但对煅烧焦供应的影响是间接的,评分偏弱(+0.13)。价格已上涨15%。",
       "drivers_zh": [
-        "Ras Tanura炼油厂遭袭击及海湾风险",
-        "墨西哥和俄罗斯炼厂停产",
-        "水泥行业对石油焦的需求提振2027年需求"
+        "沙特、墨西哥和俄罗斯炼厂中断",
+        "石油焦和运费推高水泥需求",
+        "价格三个月上涨15%"
       ],
-      "summary_zh": "炼厂停产略有支撑,水泥需求也带来一定拉动。但供应压力得分偏弱(+0.13),且没有新闻直接涉及煅烧焦供应。价格已上涨15%。",
-      "watch_next_zh": "关注Ras Tanura和Salina Cruz停产持续多久及对石油焦出口的影响。"
+      "watch_next_zh": "关注海湾炼厂是否长期受损以及萨利纳克鲁斯复产。"
     },
     {
       "commodity": "Pet Coke PPI index (broad)",
       "outlook": "Neutral",
       "confidence": "low",
       "drivers": [
-        "Refinery disruptions in Saudi Arabia, Mexico, Russia",
-        "Cement demand supports petcoke",
-        "Price up 46% in 12 months, down 5% in 3 months"
+        "Refinery disruptions in Saudi Arabia, Mexico and Russia",
+        "Cement demand supported by petcoke and freight costs",
+        "Price down 5% in 3 months"
       ],
-      "summary": "Refinery outages are mildly bullish, but the supply score is weak (+0.13) and the headlines are indirect. Price rose strongly over a year and has eased recently, so much appears priced in.",
-      "watch_next": "Watch for refinery restarts and any Gulf shipping disruption.",
+      "summary": "Refinery outages add some supply risk, but they are mostly short-lived and the score is weak (+0.13). The index is up 46% over 12 months and slightly lower over 3 months.",
+      "watch_next": "Watch for lasting Gulf refinery damage and Salina Cruz restart timing.",
+      "summary_zh": "炼厂中断带来一定供应风险,但多为短期,评分偏弱(+0.13)。指数十二个月上涨46%,近三个月小幅回落。",
       "drivers_zh": [
-        "沙特、墨西哥、俄罗斯炼厂中断",
-        "水泥行业需求支撑石油焦",
-        "价格12个月上涨46%,三个月下跌5%"
+        "沙特、墨西哥和俄罗斯炼厂中断",
+        "石油焦和运费支撑水泥需求",
+        "价格三个月下跌5%"
       ],
-      "summary_zh": "炼厂停产略偏利多,但供应压力得分偏弱(+0.13),且新闻多为间接相关。价格一年大涨、近期回落,多数因素似已计入。",
-      "watch_next_zh": "关注炼厂复产情况及海湾航运中断。"
+      "watch_next_zh": "关注海湾炼厂是否长期受损以及萨利纳克鲁斯复产时间。"
     }
   ]
 }
