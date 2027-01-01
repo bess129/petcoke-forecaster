@@ -11,3 +11,4 @@ made_on,commodity,base_month,base_price,target_month,forecast,lo,hi,model
 2026-11-11,Pet Coke PPI index (broad),2026-09-01,1229.464,2026-10-01,1242.6056,1122.1692,1363.042,Momentum (ridge)
 2026-11-12,Gold,2026-10-01,4121.15,2026-11-01,4121.15,3774.827,4467.473,No-change
 2026-12-01,Gold,2026-11-01,3811.61,2026-12-01,3811.61,3503.7107,4119.5093,No-change
+2027-01-01,Gold,2026-12-01,3686.03,2027-01-01,3960.5399,3623.6447,4297.4352,Blend: LightGBM + No-change
